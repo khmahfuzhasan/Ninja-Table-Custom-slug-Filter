@@ -15,10 +15,10 @@
  * @wordpress-plugin
  * Plugin Name:       Ninja Table Custom Slug Filter
  * Plugin URI:        https://github.com/khmahfuzhasan/Ninja-Table-Custom-slug-Filter
- * Description:       This is a short description of what the plugin does. It's displayed in the WordPress admin area.
+ * Description:       Ninja Tables Pro add-on that filters table rows by the current page slug.
  * Version:           1.0.0
  * Author:            Khandaker Mahfuz Hasan
- * Author URI:        https//showrav.com
+ * Author URI:        https://showrav.com
  * License:           GPL-2.0+
  * License URI:       http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain:       ninja-table-custom-slug-filter
